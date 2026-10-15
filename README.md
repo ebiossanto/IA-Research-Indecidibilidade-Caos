@@ -70,9 +70,8 @@ Guia completo: **[`REHYDRATION.md`](REHYDRATION.md)**.
 
 ## Status de certificação
 
-`formal-certification/certificates/certificate.json` — hash
-`585873af5f537a3c511e6b4a29f8b3eed023faa3b4ddbfee2665d028bd5641d3`,
-verificação **20/20**, níveis 0–3 completos (nível 4 pendente).
+`formal-certification/certificates/certificate.json` — verificação **20/20**,
+níveis 0–3 completos (nível 4 pendente).
 
 Espectro de confiança: **δ 0,92 ≥ γ 0,90 ≥ β 0,80 ≥ ρ 0,78**.
 

@@ -101,8 +101,8 @@
         },
         {
           "path": "README.md",
-          "sha256": "7f3d874bbd84a14a26a7e382832c7a25d61ae08ad2ce19e5b32bc2515d35449e",
-          "bytes": 2635,
+          "sha256": "9515544ae6045be9216aa3fa850466bc9c169b3f0ac1efb738b6ac7934fa29a3",
+          "bytes": 3542,
           "status": "registrado"
         }
       ],
@@ -151,7 +151,7 @@
     "tool": "certifier_core.py",
     "version": "1.0.0"
   },
-  "timestamp_utc": "2026-10-15T19:10:17+00:00",
+  "timestamp_utc": "2026-10-15T19:18:21+00:00",
   "avisos": [],
-  "certificate_hash": "585873af5f537a3c511e6b4a29f8b3eed023faa3b4ddbfee2665d028bd5641d3"
+  "certificate_hash": "81df03856b61c4fc34c89199b6c663de112b74221676465b3f6b868cc55b02eb"
 }
