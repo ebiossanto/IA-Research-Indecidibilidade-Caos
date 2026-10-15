@@ -1,0 +1,40 @@
+{
+  "experimento": "E3_predizibilidade_basilica",
+  "numpy": "2.5.3",
+  "plataforma": "win32",
+  "python": "3.12.10",
+  "resultados": {
+    "acuracias": {
+      "BACIA": {
+        "k=0": 0.2553191489361702,
+        "k=1": 0.6666666666666666,
+        "k=2": 0.29411764705882354,
+        "k=3": 0.18181818181818182
+      },
+      "FRONTEIRA": {
+        "k=0": 0.4915272727272727,
+        "k=1": 0.9783186001673396,
+        "k=2": 0.9859160055316981,
+        "k=3": 0.9873666581716242
+      }
+    },
+    "c": {
+      "imag": 0.0,
+      "real": -1.0
+    },
+    "mapa": "z^2 + c",
+    "n_amostras_bacia": 20,
+    "n_amostras_fronteira": 11,
+    "ordem_max_k": 3,
+    "tamanho": 2500,
+    "veredito": {
+      "acuracia_max_bacia": 0.6666666666666666,
+      "acuracia_max_fronteira": 0.9873666581716242,
+      "fronteira_resiste_a_markov": false,
+      "leitura": "Se max_k(acurácia_fronteira) < 1, nenhum modelo de Markov de ordem ≤ k decide a classe por itinerário."
+    }
+  },
+  "seed": 20261015,
+  "timestamp_utc": "2026-10-15T19:08:41.359726+00:00",
+  "versao": "1.0.0"
+}

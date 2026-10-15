@@ -1,0 +1,40 @@
+{
+  "experimento": "E3_predizibilidade_coelho",
+  "numpy": "2.5.3",
+  "plataforma": "win32",
+  "python": "3.12.10",
+  "resultados": {
+    "acuracias": {
+      "BACIA": {
+        "k=0": 0.21951219512195122,
+        "k=1": 0.6538461538461539,
+        "k=2": 0.47058823529411764,
+        "k=3": 0.7
+      },
+      "FRONTEIRA": {
+        "k=0": 0.3375,
+        "k=1": 0.9726890756302521,
+        "k=2": 0.9756805444355484,
+        "k=3": 0.9835802963556267
+      }
+    },
+    "c": {
+      "imag": 0.745,
+      "real": -0.123
+    },
+    "mapa": "z^2 + c",
+    "n_amostras_bacia": 15,
+    "n_amostras_fronteira": 8,
+    "ordem_max_k": 3,
+    "tamanho": 2500,
+    "veredito": {
+      "acuracia_max_bacia": 0.7,
+      "acuracia_max_fronteira": 0.9835802963556267,
+      "fronteira_resiste_a_markov": false,
+      "leitura": "Se max_k(acurácia_fronteira) < 1, nenhum modelo de Markov de ordem ≤ k decide a classe por itinerário."
+    }
+  },
+  "seed": 20261015,
+  "timestamp_utc": "2026-10-15T19:03:14.159784+00:00",
+  "versao": "1.0.0"
+}

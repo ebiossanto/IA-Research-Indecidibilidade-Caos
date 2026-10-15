@@ -1,0 +1,134 @@
+{
+  "experimento": "E5_reducao_mt",
+  "numpy": "2.5.3",
+  "plataforma": "win32",
+  "python": "3.12.10",
+  "resultados": {
+    "busca_cega": {
+      "fracao_decidivel_por_horizonte": 0.42857142857142855,
+      "leitura": "Máquinas que não param nunca são decididas por horizonte finito — impossibilidade de predição do escape.",
+      "n_decidem": 3,
+      "n_total": 7,
+      "resultados": [
+        {
+          "decidiu_no_horizonte": true,
+          "horizonte": 500,
+          "maquina": "halt_imediato",
+          "parou_em": 1
+        },
+        {
+          "decidiu_no_horizonte": true,
+          "horizonte": 500,
+          "maquina": "anda_e_para",
+          "parou_em": 2
+        },
+        {
+          "decidiu_no_horizonte": true,
+          "horizonte": 500,
+          "maquina": "conta_tres",
+          "parou_em": 4
+        },
+        {
+          "decidiu_no_horizonte": false,
+          "horizonte": 500,
+          "maquina": "direita_sempre",
+          "parou_em": null
+        },
+        {
+          "decidiu_no_horizonte": false,
+          "horizonte": 500,
+          "maquina": "esquerda_sempre",
+          "parou_em": null
+        },
+        {
+          "decidiu_no_horizonte": false,
+          "horizonte": 500,
+          "maquina": "loop_dois_estados",
+          "parou_em": null
+        },
+        {
+          "decidiu_no_horizonte": false,
+          "horizonte": 500,
+          "maquina": "nao_para_alterna",
+          "parou_em": null
+        }
+      ]
+    },
+    "casos": [
+      {
+        "codigo_inicial": 2097152,
+        "concordante": true,
+        "ground_truth_halt": true,
+        "maquina": "halt_imediato",
+        "n_estados": 1,
+        "na_bacia": true,
+        "passos_ate_decisao": 1
+      },
+      {
+        "codigo_inicial": 2097152,
+        "concordante": true,
+        "ground_truth_halt": true,
+        "maquina": "anda_e_para",
+        "n_estados": 2,
+        "na_bacia": true,
+        "passos_ate_decisao": 2
+      },
+      {
+        "codigo_inicial": 2097152,
+        "concordante": true,
+        "ground_truth_halt": true,
+        "maquina": "conta_tres",
+        "n_estados": 4,
+        "na_bacia": true,
+        "passos_ate_decisao": 4
+      },
+      {
+        "codigo_inicial": 2097152,
+        "concordante": true,
+        "ground_truth_halt": false,
+        "maquina": "direita_sempre",
+        "n_estados": 1,
+        "na_bacia": false,
+        "passos_ate_decisao": 2000
+      },
+      {
+        "codigo_inicial": 2097152,
+        "concordante": true,
+        "ground_truth_halt": false,
+        "maquina": "esquerda_sempre",
+        "n_estados": 1,
+        "na_bacia": false,
+        "passos_ate_decisao": 2000
+      },
+      {
+        "codigo_inicial": 2097152,
+        "concordante": true,
+        "ground_truth_halt": false,
+        "maquina": "loop_dois_estados",
+        "n_estados": 2,
+        "na_bacia": false,
+        "passos_ate_decisao": 2000
+      },
+      {
+        "codigo_inicial": 2097152,
+        "concordante": true,
+        "ground_truth_halt": false,
+        "maquina": "nao_para_alterna",
+        "n_estados": 2,
+        "na_bacia": false,
+        "passos_ate_decisao": 2000
+      }
+    ],
+    "veredito": {
+      "concordancias": 7,
+      "horizonte": 2000,
+      "leitura": "Se 'c ∈ B(0)' coincide com 'M(x) para' em todos os casos, a redução está corretamente implementada; como a parada é indecidível (Turing), a pertença à bacia é indecidível.",
+      "reducao_valida": true,
+      "taxa_concordancia": 1.0,
+      "total": 7
+    }
+  },
+  "seed": 20261015,
+  "timestamp_utc": "2026-10-15T19:08:43.505839+00:00",
+  "versao": "1.0.0"
+}

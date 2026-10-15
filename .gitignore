@@ -1,0 +1,20 @@
+# Build artifacts do Lean
+/.lake/
+formal/.lake/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# SO / IDE
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+
+# Temporários
+*.tmp
+*.bak

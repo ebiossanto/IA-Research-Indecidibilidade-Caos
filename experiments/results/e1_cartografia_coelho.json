@@ -1,0 +1,48 @@
+{
+  "experimento": "E1_cartografia_coelho",
+  "numpy": "2.5.3",
+  "plataforma": "win32",
+  "python": "3.12.10",
+  "resultados": {
+    "c": {
+      "imag": 0.745,
+      "real": -0.123
+    },
+    "contagem": {
+      "BACIA": 146962,
+      "FRONTEIRA": 13038
+    },
+    "custo": {
+      "complexidade": "O(N · n_iter), N = n_grade^2 (vetorizado numpy)"
+    },
+    "dimensao_fractal": {
+      "caixas_ocupadas": [
+        1264,
+        5060,
+        20294
+      ],
+      "dimensao_estimada": 2.00249244171321,
+      "escalas": [
+        100,
+        200,
+        400
+      ],
+      "nota": "d≈2 indica curva de Jordan com interior (Basílica); d<2 indica conjunto de Cantor (Julia desconexo)."
+    },
+    "dominio": "[-2.0,2.0]^2",
+    "fracao": {
+      "BACIA": 0.9185125,
+      "FRONTEIRA": 0.0814875
+    },
+    "mapa": "z^2 + c",
+    "n_grade": 400,
+    "n_iter_classifica": 300,
+    "n_pontos": 160000,
+    "pontos_por_segundo": 335579.72366084624,
+    "raio_escape": 2.0,
+    "tempo_s": 0.47678685188293457
+  },
+  "seed": 20261015,
+  "timestamp_utc": "2026-10-15T19:03:11.489953+00:00",
+  "versao": "1.0.0"
+}

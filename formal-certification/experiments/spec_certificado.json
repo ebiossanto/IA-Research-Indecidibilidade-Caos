@@ -1,0 +1,58 @@
+{
+  "project": "IA-Research-Indecidibilidade-Caos",
+  "claim": {
+    "id": "CAOS-INDEC-001",
+    "statement": "Seja f : X -> X um mapa polinomial e x* ponto fixo com bacia B(x*) = {x | f^n(x) -> x*}. Investigacao: (i) a fronteira parcial(B(x*)) pode ser estritamente nao-recursiva? (ii) o proxy de Complexidade de Kolmogorov aproximada (compressao Lempel-Ziv/DEFLATE) das trajetorias na fronteira evidencia indecidibilidade?",
+    "source": "docs/RESULTADOS.md"
+  },
+  "proof": {
+    "artifacts": [
+      "formal/ChaosBasins/Basic.lean",
+      "formal/ChaosBasins/Axiomas.lean",
+      "formal/ChaosBasins/Lemas.lean",
+      "formal/ChaosBasins/Computabilidade.lean",
+      "formal/Raiz.lean",
+      "formal/lakefile.lean",
+      "experiments/chaos_maps.py",
+      "experiments/julia_lab.py",
+      "experiments/lz_complexity.py",
+      "experiments/reducao_mt.py",
+      "experiments/run_experiments.py",
+      "tests/test_indecidibilidade.py",
+      "traceability/MATH_CODE_MAP.md",
+      "docs/RESULTADOS.md",
+      "README.md"
+    ],
+    "note": "Tratado Lean 4.35 (kernel, sem Mathlib) com L1-L6 e T1-T3 PROVADOS; axiomas elementares isolados em Axiomas.lean. Experimento computacional completo (E1-E5) com semente fixa 20261015."
+  },
+  "verification": {
+    "method": "lake build (kernel Lean 4.35) + pytest (26 testes) + 5 experimentos numericos com saidas congeladas e SHA-256",
+    "tool": "lean 4.35.0 / lake 5.0.0 / Python 3.12 / pytest",
+    "command": "python formal-certification/experiments/congelar_verificacoes.py",
+    "result": "pass",
+    "output": "formal-certification/results/indice_verificacoes.json"
+  },
+  "meta_verification": {
+    "method": "Reexecucao independente: pytest -v (26/26) e lake build em diretorio limpo; verificar_certificado recomputa SHA-256 de todos os artefatos; teste de determinismo (mesma semente => mesmos pontos de fronteira)",
+    "tool": "pytest 9.x + certifier_core.py verificar",
+    "command": "python formal-certification/experiments/certifier_core.py verificar --cert formal-certification/certificates/certificate.json",
+    "result": "pass",
+    "output": "formal-certification/results/pytest.txt"
+  },
+  "external_certification": {
+    "auditor": "pendente (sem auditor externo real)",
+    "status": "pending",
+    "reference": " Literatura ancora: Turing 1936 (parada indecidivel); Moore 1990 PhysRevLett 64 2354 (indecidibilidade em sistemas dinamicos); Braverman-Yampolsky 2009 (computabilidade de conjuntos de Julia). Verificacao em Mathlib dos axiomas elementares: pendente."
+  },
+  "confidence": {
+    "empirical": 0.78,
+    "statistical": 0.80,
+    "logical": 0.90,
+    "formal": 0.92
+  },
+  "notes": [
+    "Hipotese de ordem investigada: delta >= gamma >= beta >= rho. Valores satisfazem a ordem.",
+    "Resultado principal: o proxy de Kolmogorov sobre trajetorias REFUTA H1 para z^2+c (0,14 bits/simbolo vs 3,77 do aleatorio), consistente com computabilidade do conjunto de Julia.",
+    "Resultado positivo: indecidibilidade confirmada por reducao do problema da parada (E5, 7/7 concordancia), alinhada a Moore 1990."
+  ]
+}

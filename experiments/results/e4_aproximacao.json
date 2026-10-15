@@ -1,0 +1,46 @@
+{
+  "experimento": "E4_aproximacao_basilica",
+  "numpy": "2.5.3",
+  "plataforma": "win32",
+  "python": "3.12.10",
+  "resultados": {
+    "algoritmo": "grade de passo h + adjacência topológica",
+    "c": {
+      "imag": 0.0,
+      "real": -1.0
+    },
+    "conclusao": "A fronteira é efetivamente aproximável com erro controlado: existe algoritmo que, dado ε>0, devolve ε-aproximação em tempo finito (computabilidade numérica — cf. Braverman–Yampolsky 2006 para z²+c).",
+    "expoente_escala_d": 1.2572865864148792,
+    "mapa": "z^2 + c",
+    "resultados": [
+      {
+        "epsilon": 0.02,
+        "garantia_erro": "erro_Linf <= 0.02 (meio passo da grade)",
+        "n_celulas_fronteira": 224,
+        "n_lados_grade": 100,
+        "passo_h": 0.04,
+        "tempo_s": 0.05545330047607422
+      },
+      {
+        "epsilon": 0.01,
+        "garantia_erro": "erro_Linf <= 0.01 (meio passo da grade)",
+        "n_celulas_fronteira": 516,
+        "n_lados_grade": 200,
+        "passo_h": 0.02,
+        "tempo_s": 0.17903780937194824
+      },
+      {
+        "epsilon": 0.005,
+        "garantia_erro": "erro_Linf <= 0.005 (meio passo da grade)",
+        "n_celulas_fronteira": 1280,
+        "n_lados_grade": 400,
+        "passo_h": 0.01,
+        "tempo_s": 1.1769812107086182
+      }
+    ],
+    "tempo_total_s": 1.4114723205566406
+  },
+  "seed": 20261015,
+  "timestamp_utc": "2026-10-15T19:08:42.773196+00:00",
+  "versao": "1.0.0"
+}

@@ -1,0 +1,16 @@
+# comando: ['C:\\Users\\Euzébio Soares\\AppData\\Local\\Programs\\Python\\Python312\\python.exe', 'experiments/run_experiments.py', '--todos', '--c', 'basilica', '--grade', '500', '--n-amostras', '40']
+# diretorio: C:\IC-Caos
+# exit_code: 0
+# congelado_em: 2026-10-15T19:08:43+00:00
+# --- saída ---
+[E1] Cartografia da bacia...
+   c=(-1.0,0.0) grade=500 frac_fronteira=0.0881 dim~2.011 (1.0s)
+[E2] Complexidade de Kolmogorov (LZ + DEFLATE)...
+   fronteira n=22 bits/s=0.140 | aleatoria=3.766 | H1=False
+[E3] Predizibilidade (Markov)...
+   front_max=0.987 bacia_max=0.667 | resiste=False
+[E4] Aproximacao com garantia de erro...
+   expoente_escala_d=1.257 (3 niveis de epsilon, 1.4s)
+[E5] Reducao halting -> pertenca a bacia...
+   concordancia 7/7 | reducao_valida=True | decidiveis_por_horizonte=3/7
+Artefatos: 5; Ã­ndice em indice_artefatos.json

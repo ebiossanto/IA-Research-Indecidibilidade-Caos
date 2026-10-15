@@ -1,0 +1,42 @@
+# comando: ['C:\\Users\\Euzébio Soares\\AppData\\Local\\Programs\\Python\\Python312\\python.exe', '-m', 'pytest', 'tests', '-v', '--tb=short']
+# diretorio: C:\IC-Caos
+# exit_code: 0
+# congelado_em: 2026-10-15T19:08:34+00:00
+# --- saída ---
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.1.1, pluggy-1.6.0 -- C:\Users\Euzébio Soares\AppData\Local\Programs\Python\Python312\python.exe
+cachedir: .pytest_cache
+hypothesis profile 'default'
+rootdir: C:\IC-Caos
+plugins: anyio-4.15.1, hypothesis-6.169.0, platformdirs-4.13.0, asyncio-1.4.0, cov-7.1.0
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collecting ... collected 26 items
+
+tests/test_indecidibilidade.py::TestCalibracaoLZ::test_periodica_e_comprimivel PASSED [  3%]
+tests/test_indecidibilidade.py::TestCalibracaoLZ::test_aleatoria_binaria_e_incomprimivel PASSED [  7%]
+tests/test_indecidibilidade.py::TestCalibracaoLZ::test_aleatoria_alfabeto8_e_incomprimivel PASSED [ 11%]
+tests/test_indecidibilidade.py::TestCalibracaoLZ::test_estruturada_bloco_e_comprimivel PASSED [ 15%]
+tests/test_indecidibilidade.py::TestCalibracaoLZ::test_lz77_periodico_nao_satura PASSED [ 19%]
+tests/test_indecidibilidade.py::TestCalibracaoLZ::test_patamar_teorico_consistente PASSED [ 23%]
+tests/test_indecidibilidade.py::TestCalibracaoLZ::test_deteccao_saturacao_detecta_periodico PASSED [ 26%]
+tests/test_indecidibilidade.py::TestMapaJulia::test_fora_do_disco_escapa PASSED [ 30%]
+tests/test_indecidibilidade.py::TestMapaJulia::test_ponto_critico_nao_escapa PASSED [ 34%]
+tests/test_indecidibilidade.py::TestMapaJulia::test_fracao_fronteira_estavel PASSED [ 38%]
+tests/test_indecidibilidade.py::TestMapaJulia::test_adjacencia_exclui_interior PASSED [ 42%]
+tests/test_indecidibilidade.py::TestMapaJulia::test_escape_condicional_discrimina PASSED [ 46%]
+tests/test_indecidibilidade.py::TestMapaJulia::test_amostras_refinadas_sao_longas PASSED [ 50%]
+tests/test_indecidibilidade.py::TestMapaJulia::test_reprodutibilidade_amostragem PASSED [ 53%]
+tests/test_indecidibilidade.py::TestComplexidadeFronteira::test_fronteira_e_comprimivel PASSED [ 57%]
+tests/test_indecidibilidade.py::TestComplexidadeFronteira::test_fronteira_muito_abaixo_do_aleatorio PASSED [ 61%]
+tests/test_indecidibilidade.py::TestComplexidadeFronteira::test_veredito_H1_reproduzivel PASSED [ 65%]
+tests/test_indecidibilidade.py::TestReducaoMT::test_concordancia_total PASSED [ 69%]
+tests/test_indecidibilidade.py::TestReducaoMT::test_halt_imediato_esta_na_bacia PASSED [ 73%]
+tests/test_indecidibilidade.py::TestReducaoMT::test_direita_sempre_nunca_para PASSED [ 76%]
+tests/test_indecidibilidade.py::TestReducaoMT::test_conta_tres_para PASSED [ 80%]
+tests/test_indecidibilidade.py::TestReducaoMT::test_codificacao_injetora PASSED [ 84%]
+tests/test_indecidibilidade.py::TestReducaoMT::test_horizonte_nao_decide_nao_parados PASSED [ 88%]
+tests/test_indecidibilidade.py::TestReprodutibilidade::test_seed_fixa PASSED [ 92%]
+tests/test_indecidibilidade.py::TestReprodutibilidade::test_amostras_identicas_entre_chamadas PASSED [ 96%]
+tests/test_indecidibilidade.py::TestReprodutibilidade::test_grade_deterministica PASSED [100%]
+
+============================= 26 passed in 5.85s ==============================

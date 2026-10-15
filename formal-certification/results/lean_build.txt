@@ -1,0 +1,15 @@
+# comando: ['lake', 'build']
+# diretorio: C:\IC-Caos\formal
+# exit_code: 0
+# congelado_em: 2026-10-15T19:08:26+00:00
+# --- saída ---
+âš  [5/7] Replayed ChaosBasins.Computabilidade
+warning: ChaosBasins/Computabilidade.lean:98:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  iÌµfÌµ_ÌµpÌµoÌµsÌµiÌ²tÌ²eÌ²_Ì²eÌ²qÌ²_Ì²lÌ²eÌ²fÌ²tÌ²
+warning: ChaosBasins/Computabilidade.lean:104:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  iÌµfÌµ_ÌµnÌµeÌµgÌµiÌ²tÌ²eÌ²_Ì²eÌ²qÌ²_Ì²rÌ²iÌ²gÌ²hÌ²tÌ²
+Build completed successfully (7 jobs).

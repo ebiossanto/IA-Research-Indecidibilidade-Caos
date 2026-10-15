@@ -1,0 +1,38 @@
+{
+  "experimento": "INDICE_ARTEFATOS",
+  "numpy": "2.5.3",
+  "plataforma": "win32",
+  "python": "3.12.10",
+  "resultados": {
+    "artefatos": [
+      {
+        "arquivo": "e1_cartografia.json",
+        "bytes": 1154,
+        "sha256": "26ac89fb1372428fcf4705173b56db6cc2cf43762ee8dc5f05867477b184f371"
+      },
+      {
+        "arquivo": "e2_kolmogorov.json",
+        "bytes": 6054,
+        "sha256": "62513d1702b7031a20285d7f20071429bb738b0676b98ec5b5c3c467862cfb51"
+      },
+      {
+        "arquivo": "e3_predizibilidade.json",
+        "bytes": 1112,
+        "sha256": "f071e2f468a8754590a2c60a305a64314afd51efd67ef4a57eb1f2eb015b99cb"
+      },
+      {
+        "arquivo": "e4_aproximacao.json",
+        "bytes": 1484,
+        "sha256": "01f54a0e55f3a5550efb00693a3b6eb421bcd47ec47822f4552c3d87b79764cb"
+      },
+      {
+        "arquivo": "e5_reducao_mt.json",
+        "bytes": 3766,
+        "sha256": "f65a51a8c0bee540084c18a29f0410e8ca02588abe00badf932ab31a574d54d2"
+      }
+    ]
+  },
+  "seed": 20261015,
+  "timestamp_utc": "2026-10-15T19:08:43.554373+00:00",
+  "versao": "1.0.0"
+}

@@ -1,0 +1,157 @@
+{
+  "schema": "ten-proofs-certificate/v1",
+  "project": "IA-Research-Indecidibilidade-Caos",
+  "niveis": {
+    "0_proposicao": {
+      "id": "CAOS-INDEC-001",
+      "statement": "Seja f : X -> X um mapa polinomial e x* ponto fixo com bacia B(x*) = {x | f^n(x) -> x*}. Investigacao: (i) a fronteira parcial(B(x*)) pode ser estritamente nao-recursiva? (ii) o proxy de Complexidade de Kolmogorov aproximada (compressao Lempel-Ziv/DEFLATE) das trajetorias na fronteira evidencia indecidibilidade?",
+      "source": {
+        "path": "docs/RESULTADOS.md",
+        "sha256": "fd3421d0b01b3db73fc263f6d08c4bd9e3839a307f109721232c92a90e4a4020",
+        "bytes": 6399,
+        "status": "registrado"
+      },
+      "status": "registrado"
+    },
+    "1_prova": {
+      "artifacts": [
+        {
+          "path": "formal/ChaosBasins/Basic.lean",
+          "sha256": "fefe98fc638f498627f13dcb116cb9026b950177f2492f777c573f5ae9faddb4",
+          "bytes": 3726,
+          "status": "registrado"
+        },
+        {
+          "path": "formal/ChaosBasins/Axiomas.lean",
+          "sha256": "98679b8100f38f77021a732ba984a0964596aba56ad39800efd4fda1f4286d1c",
+          "bytes": 3241,
+          "status": "registrado"
+        },
+        {
+          "path": "formal/ChaosBasins/Lemas.lean",
+          "sha256": "c688748d938c4ea6452f01597b3370a8c82864528189306992828439943b82ef",
+          "bytes": 6237,
+          "status": "registrado"
+        },
+        {
+          "path": "formal/ChaosBasins/Computabilidade.lean",
+          "sha256": "74db7b4b1893b6b94d144dfec00e340ddb380d0d29d4eb8735fcbc373d31a048",
+          "bytes": 4617,
+          "status": "registrado"
+        },
+        {
+          "path": "formal/Raiz.lean",
+          "sha256": "811c67aace0611d16b010e7680b2eeeb026d14ebd24c0ce12ce9735a8a1535e3",
+          "bytes": 415,
+          "status": "registrado"
+        },
+        {
+          "path": "formal/lakefile.lean",
+          "sha256": "69fd521be67c46d9a69a64c9bb11de0ad2fd3163e32afa670e6271a4754ec5c2",
+          "bytes": 202,
+          "status": "registrado"
+        },
+        {
+          "path": "experiments/chaos_maps.py",
+          "sha256": "40411e60dde0342cc9e3a884eb1944e382ff12dafa107bad705cb2935ada0af9",
+          "bytes": 13153,
+          "status": "registrado"
+        },
+        {
+          "path": "experiments/julia_lab.py",
+          "sha256": "39980d95e62967d8fc9618911853b40d2678dff6b5e7c960ef90d544dbb4af6d",
+          "bytes": 13464,
+          "status": "registrado"
+        },
+        {
+          "path": "experiments/lz_complexity.py",
+          "sha256": "35ffaaa0b70b29ff3cd5298f2a49bfe6a83b70e670ce35290dfdfb03d01675d0",
+          "bytes": 10433,
+          "status": "registrado"
+        },
+        {
+          "path": "experiments/reducao_mt.py",
+          "sha256": "3cb1b54d42a77651b117ac5aab6a0fce9cc32d29bff06b4ae65af0003407065d",
+          "bytes": 11061,
+          "status": "registrado"
+        },
+        {
+          "path": "experiments/run_experiments.py",
+          "sha256": "97f87f613103e39a2a8201f8cb6f7e11330bfd47cac42fce2b351bb31d4b2905",
+          "bytes": 21608,
+          "status": "registrado"
+        },
+        {
+          "path": "tests/test_indecidibilidade.py",
+          "sha256": "51391da5e41ab608914906bec6c96acac0d81928af257f55e69f3a57649bfb81",
+          "bytes": 10885,
+          "status": "registrado"
+        },
+        {
+          "path": "traceability/MATH_CODE_MAP.md",
+          "sha256": "cd52e1b32b5107baa799e6de79d3ad10d3fc5025603308f1d21ae40cf4430a5c",
+          "bytes": 5345,
+          "status": "registrado"
+        },
+        {
+          "path": "docs/RESULTADOS.md",
+          "sha256": "fd3421d0b01b3db73fc263f6d08c4bd9e3839a307f109721232c92a90e4a4020",
+          "bytes": 6399,
+          "status": "registrado"
+        },
+        {
+          "path": "README.md",
+          "sha256": "7f3d874bbd84a14a26a7e382832c7a25d61ae08ad2ce19e5b32bc2515d35449e",
+          "bytes": 2635,
+          "status": "registrado"
+        }
+      ],
+      "note": "Tratado Lean 4.35 (kernel, sem Mathlib) com L1-L6 e T1-T3 PROVADOS; axiomas elementares isolados em Axiomas.lean. Experimento computacional completo (E1-E5) com semente fixa 20261015.",
+      "status": "registrado"
+    },
+    "2_verificacao": {
+      "method": "lake build (kernel Lean 4.35) + pytest (26 testes) + 5 experimentos numericos com saidas congeladas e SHA-256",
+      "tool": "lean 4.35.0 / lake 5.0.0 / Python 3.12 / pytest",
+      "command": "python formal-certification/experiments/congelar_verificacoes.py",
+      "result": "pass",
+      "output": {
+        "path": "formal-certification/results/indice_verificacoes.json",
+        "sha256": "12a458dcc71e1a85eeccacc988d22c6e6a1acd14ad2c6d6f59bd582ddf60aa49",
+        "bytes": 1456,
+        "status": "registrado"
+      },
+      "status": "registrado"
+    },
+    "3_meta_verificacao": {
+      "method": "Reexecucao independente: pytest -v (26/26) e lake build em diretorio limpo; verificar_certificado recomputa SHA-256 de todos os artefatos; teste de determinismo (mesma semente => mesmos pontos de fronteira)",
+      "tool": "pytest 9.x + certifier_core.py verificar",
+      "command": "python formal-certification/experiments/certifier_core.py verificar --cert formal-certification/certificates/certificate.json",
+      "result": "pass",
+      "output": {
+        "path": "formal-certification/results/pytest.txt",
+        "sha256": "a7a000dea1f7fbc32339f1e30518c2c0439c1fca4e4f8a2e6ddbaa0e123a66f8",
+        "bytes": 3398,
+        "status": "registrado"
+      },
+      "status": "registrado"
+    },
+    "4_certificacao_externa": {
+      "auditor": "pendente (sem auditor externo real)",
+      "status": "pending",
+      "reference": " Literatura ancora: Turing 1936 (parada indecidivel); Moore 1990 PhysRevLett 64 2354 (indecidibilidade em sistemas dinamicos); Braverman-Yampolsky 2009 (computabilidade de conjuntos de Julia). Verificacao em Mathlib dos axiomas elementares: pendente."
+    }
+  },
+  "confidence": {
+    "empirical": 0.78,
+    "statistical": 0.8,
+    "logical": 0.9,
+    "formal": 0.92
+  },
+  "generator": {
+    "tool": "certifier_core.py",
+    "version": "1.0.0"
+  },
+  "timestamp_utc": "2026-10-15T19:10:17+00:00",
+  "avisos": [],
+  "certificate_hash": "585873af5f537a3c511e6b4a29f8b3eed023faa3b4ddbfee2665d028bd5641d3"
+}

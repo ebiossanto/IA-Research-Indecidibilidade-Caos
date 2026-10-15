@@ -1,0 +1,48 @@
+{
+  "schema": "verificacoes-congeladas/v1",
+  "timestamp_utc": "2026-10-15T19:08:43+00:00",
+  "verificacoes": {
+    "lean_build": {
+      "comando": [
+        "lake",
+        "build"
+      ],
+      "exit_code": 0,
+      "arquivo": "C:\\IC-Caos\\formal-certification\\results\\lean_build.txt",
+      "sha256": "8f61547f6c91e333ad0934a1682ed6bf4dc2272978b625ba2919aa2eff8c7dff",
+      "resultado": "pass"
+    },
+    "pytest": {
+      "comando": [
+        "C:\\Users\\Euzébio Soares\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "-m",
+        "pytest",
+        "tests",
+        "-v",
+        "--tb=short"
+      ],
+      "exit_code": 0,
+      "arquivo": "C:\\IC-Caos\\formal-certification\\results\\pytest.txt",
+      "sha256": "a7a000dea1f7fbc32339f1e30518c2c0439c1fca4e4f8a2e6ddbaa0e123a66f8",
+      "resultado": "pass"
+    },
+    "experimentos": {
+      "comando": [
+        "C:\\Users\\Euzébio Soares\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "experiments/run_experiments.py",
+        "--todos",
+        "--c",
+        "basilica",
+        "--grade",
+        "500",
+        "--n-amostras",
+        "40"
+      ],
+      "exit_code": 0,
+      "arquivo": "C:\\IC-Caos\\formal-certification\\results\\experimentos.txt",
+      "sha256": "2399292b9a0c69c30825e50ed7b4bc5dde1a167e66b81f51b8b5e6f17ddd0c49",
+      "resultado": "pass"
+    }
+  },
+  "todos_passaram": true
+}

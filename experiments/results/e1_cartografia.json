@@ -1,0 +1,48 @@
+{
+  "experimento": "E1_cartografia_basilica",
+  "numpy": "2.5.3",
+  "plataforma": "win32",
+  "python": "3.12.10",
+  "resultados": {
+    "c": {
+      "imag": 0.0,
+      "real": -1.0
+    },
+    "contagem": {
+      "BACIA": 227968,
+      "FRONTEIRA": 22032
+    },
+    "custo": {
+      "complexidade": "O(N · n_iter), N = n_grade^2 (vetorizado numpy)"
+    },
+    "dimensao_fractal": {
+      "caixas_ocupadas": [
+        1356,
+        5464,
+        22032
+      ],
+      "dimensao_estimada": 2.01108569049931,
+      "escalas": [
+        100,
+        200,
+        400
+      ],
+      "nota": "d≈2 indica curva de Jordan com interior (Basílica); d<2 indica conjunto de Cantor (Julia desconexo)."
+    },
+    "dominio": "[-2.0,2.0]^2",
+    "fracao": {
+      "BACIA": 0.911872,
+      "FRONTEIRA": 0.088128
+    },
+    "mapa": "z^2 + c",
+    "n_grade": 500,
+    "n_iter_classifica": 300,
+    "n_pontos": 250000,
+    "pontos_por_segundo": 258824.12762103687,
+    "raio_escape": 2.0,
+    "tempo_s": 0.9659068584442139
+  },
+  "seed": 20261015,
+  "timestamp_utc": "2026-10-15T19:08:36.313844+00:00",
+  "versao": "1.0.0"
+}

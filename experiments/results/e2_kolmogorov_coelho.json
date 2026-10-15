@@ -1,0 +1,239 @@
+{
+  "experimento": "E2_kolmogorov_coelho",
+  "numpy": "2.5.3",
+  "plataforma": "win32",
+  "python": "3.12.10",
+  "resultados": {
+    "agregados": {
+      "ALEATORIA": {
+        "bits_por_simbolo_max": 3.766,
+        "bits_por_simbolo_media": 3.766,
+        "bits_por_simbolo_min": 3.766,
+        "frac_COMPRIMIVEL": 0.0,
+        "frac_INCOMPRIMIVEL": 1.0,
+        "frac_saturada": 1.0,
+        "incremento_medio": 2.911208151382824,
+        "n_seq": 1,
+        "nome": "ALEATORIA",
+        "tamanho_medio": 4000,
+        "taxa_desvio": 0.0,
+        "taxa_media": 0.3435
+      },
+      "BACIA": {
+        "bits_por_simbolo_max": 72.0,
+        "bits_por_simbolo_media": 42.916825396825395,
+        "bits_por_simbolo_min": 0.0,
+        "frac_COMPRIMIVEL": 0.06666666666666667,
+        "frac_INCOMPRIMIVEL": 0.9333333333333333,
+        "frac_saturada": 0.8333333333333334,
+        "incremento_medio": 0.9597911892029539,
+        "n_seq": 30,
+        "nome": "BACIA (órbitas que escapam)",
+        "tamanho_medio": 3.2666666666666666,
+        "taxa_desvio": 0.25176360665560144,
+        "taxa_media": 0.9124338624338625
+      },
+      "ESTRUTURADA_BLOCO64": {
+        "bits_por_simbolo_max": 0.116,
+        "bits_por_simbolo_media": 0.116,
+        "bits_por_simbolo_min": 0.116,
+        "frac_COMPRIMIVEL": 1.0,
+        "frac_INCOMPRIMIVEL": 0.0,
+        "frac_saturada": 0.0,
+        "incremento_medio": 160.0,
+        "n_seq": 1,
+        "nome": "ESTRUTURADA BLOCO64",
+        "tamanho_medio": 4000,
+        "taxa_desvio": 0.0,
+        "taxa_media": 0.00625
+      },
+      "FRONTEIRA": {
+        "bits_por_simbolo_max": 0.172,
+        "bits_por_simbolo_media": 0.15828571428571428,
+        "bits_por_simbolo_min": 0.148,
+        "frac_COMPRIMIVEL": 1.0,
+        "frac_INCOMPRIMIVEL": 0.0,
+        "frac_saturada": 0.0,
+        "incremento_medio": 70.44461709515814,
+        "n_seq": 14,
+        "nome": "FRONTEIRA (itinerários em K_c)",
+        "tamanho_medio": 4000,
+        "taxa_desvio": 0.0007286502058251129,
+        "taxa_media": 0.014232142857142856
+      },
+      "PERIODICA_L1": {
+        "bits_por_simbolo_max": 0.056,
+        "bits_por_simbolo_media": 0.056,
+        "bits_por_simbolo_min": 0.056,
+        "frac_COMPRIMIVEL": 1.0,
+        "frac_INCOMPRIMIVEL": 0.0,
+        "frac_saturada": 0.0,
+        "incremento_medio": 285.7142857142857,
+        "n_seq": 1,
+        "nome": "PERIODICA L1",
+        "tamanho_medio": 4000,
+        "taxa_desvio": 0.0,
+        "taxa_media": 0.0035
+      },
+      "PERIODICA_L16": {
+        "bits_por_simbolo_max": 0.086,
+        "bits_por_simbolo_media": 0.086,
+        "bits_por_simbolo_min": 0.086,
+        "frac_COMPRIMIVEL": 1.0,
+        "frac_INCOMPRIMIVEL": 0.0,
+        "frac_saturada": 0.0,
+        "incremento_medio": 173.91304347826087,
+        "n_seq": 1,
+        "nome": "PERIODICA L16",
+        "tamanho_medio": 4000,
+        "taxa_desvio": 0.0,
+        "taxa_media": 0.00575
+      },
+      "PERIODICA_L4": {
+        "bits_por_simbolo_max": 0.062,
+        "bits_por_simbolo_media": 0.062,
+        "bits_por_simbolo_min": 0.062,
+        "frac_COMPRIMIVEL": 1.0,
+        "frac_INCOMPRIMIVEL": 0.0,
+        "frac_saturada": 0.0,
+        "incremento_medio": 266.6666666666667,
+        "n_seq": 1,
+        "nome": "PERIODICA L4",
+        "tamanho_medio": 4000,
+        "taxa_desvio": 0.0,
+        "taxa_media": 0.00375
+      }
+    },
+    "c": {
+      "imag": 0.745,
+      "real": -0.123
+    },
+    "curva_exemplar_fronteira": [
+      {
+        "c": 48,
+        "n": 200,
+        "taxa": 0.24
+      },
+      {
+        "c": 50,
+        "n": 400,
+        "taxa": 0.125
+      },
+      {
+        "c": 51,
+        "n": 600,
+        "taxa": 0.085
+      },
+      {
+        "c": 51,
+        "n": 800,
+        "taxa": 0.06375
+      },
+      {
+        "c": 52,
+        "n": 1000,
+        "taxa": 0.052
+      },
+      {
+        "c": 52,
+        "n": 1200,
+        "taxa": 0.043333333333333335
+      },
+      {
+        "c": 52,
+        "n": 1400,
+        "taxa": 0.037142857142857144
+      },
+      {
+        "c": 52,
+        "n": 1600,
+        "taxa": 0.0325
+      },
+      {
+        "c": 53,
+        "n": 1800,
+        "taxa": 0.029444444444444443
+      },
+      {
+        "c": 53,
+        "n": 2000,
+        "taxa": 0.0265
+      },
+      {
+        "c": 53,
+        "n": 2200,
+        "taxa": 0.02409090909090909
+      },
+      {
+        "c": 53,
+        "n": 2400,
+        "taxa": 0.022083333333333333
+      },
+      {
+        "c": 53,
+        "n": 2600,
+        "taxa": 0.020384615384615383
+      },
+      {
+        "c": 54,
+        "n": 2800,
+        "taxa": 0.019285714285714285
+      },
+      {
+        "c": 54,
+        "n": 3000,
+        "taxa": 0.018
+      },
+      {
+        "c": 54,
+        "n": 3200,
+        "taxa": 0.016875
+      },
+      {
+        "c": 54,
+        "n": 3400,
+        "taxa": 0.01588235294117647
+      },
+      {
+        "c": 54,
+        "n": 3600,
+        "taxa": 0.015
+      },
+      {
+        "c": 55,
+        "n": 3800,
+        "taxa": 0.014473684210526316
+      },
+      {
+        "c": 55,
+        "n": 4000,
+        "taxa": 0.01375
+      }
+    ],
+    "janela_W": 1024,
+    "mapa": "z^2 + c",
+    "n_bacia": 30,
+    "n_candidatos_adjacencia": 2120,
+    "n_fronteira": 14,
+    "niveis_setor": 8,
+    "tamanho_orbita": 4000,
+    "tempo_s": 1.065600872039795,
+    "veredito_H1": {
+      "H1_fronteira_incomprimivel": false,
+      "detalhe": {
+        "bits_aleatoria": 3.766,
+        "bits_fronteira": 0.15828571428571428,
+        "bits_periodica16": 0.086,
+        "distancia_relativa_ao_aleatorio": 0.9579698050223807,
+        "distancia_relativa_ao_periodico": 0.019194294818299068,
+        "frac_fronteira_INCOMPRIMIVEL": 0.0,
+        "janela_W": 1024,
+        "n_fronteira": 14,
+        "patamar_teorico_W": 0.1
+      }
+    }
+  },
+  "seed": 20261015,
+  "timestamp_utc": "2026-10-15T19:03:13.225770+00:00",
+  "versao": "1.0.0"
+}

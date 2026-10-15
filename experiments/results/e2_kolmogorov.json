@@ -1,0 +1,239 @@
+{
+  "experimento": "E2_kolmogorov_basilica",
+  "numpy": "2.5.3",
+  "plataforma": "win32",
+  "python": "3.12.10",
+  "resultados": {
+    "agregados": {
+      "ALEATORIA": {
+        "bits_por_simbolo_max": 3.766,
+        "bits_por_simbolo_media": 3.766,
+        "bits_por_simbolo_min": 3.766,
+        "frac_COMPRIMIVEL": 0.0,
+        "frac_INCOMPRIMIVEL": 1.0,
+        "frac_saturada": 1.0,
+        "incremento_medio": 2.911208151382824,
+        "n_seq": 1,
+        "nome": "ALEATORIA",
+        "tamanho_medio": 4000,
+        "taxa_desvio": 0.0,
+        "taxa_media": 0.3435
+      },
+      "BACIA": {
+        "bits_por_simbolo_max": 72.0,
+        "bits_por_simbolo_media": 41.64000888000888,
+        "bits_por_simbolo_min": 0.0,
+        "frac_COMPRIMIVEL": 0.075,
+        "frac_INCOMPRIMIVEL": 0.925,
+        "frac_saturada": 0.875,
+        "incremento_medio": 0.940625,
+        "n_seq": 40,
+        "nome": "BACIA (órbitas que escapam)",
+        "tamanho_medio": 3.025,
+        "taxa_desvio": 0.2638953552963912,
+        "taxa_media": 0.9122863247863248
+      },
+      "ESTRUTURADA_BLOCO64": {
+        "bits_por_simbolo_max": 0.116,
+        "bits_por_simbolo_media": 0.116,
+        "bits_por_simbolo_min": 0.116,
+        "frac_COMPRIMIVEL": 1.0,
+        "frac_INCOMPRIMIVEL": 0.0,
+        "frac_saturada": 0.0,
+        "incremento_medio": 160.0,
+        "n_seq": 1,
+        "nome": "ESTRUTURADA BLOCO64",
+        "tamanho_medio": 4000,
+        "taxa_desvio": 0.0,
+        "taxa_media": 0.00625
+      },
+      "FRONTEIRA": {
+        "bits_por_simbolo_max": 0.15,
+        "bits_por_simbolo_media": 0.1400909090909091,
+        "bits_por_simbolo_min": 0.13,
+        "frac_COMPRIMIVEL": 1.0,
+        "frac_INCOMPRIMIVEL": 0.0,
+        "frac_saturada": 0.0,
+        "incremento_medio": 84.49297178121947,
+        "n_seq": 22,
+        "nome": "FRONTEIRA (itinerários em K_c)",
+        "tamanho_medio": 4000,
+        "taxa_desvio": 0.0006815340316988115,
+        "taxa_media": 0.011875
+      },
+      "PERIODICA_L1": {
+        "bits_por_simbolo_max": 0.056,
+        "bits_por_simbolo_media": 0.056,
+        "bits_por_simbolo_min": 0.056,
+        "frac_COMPRIMIVEL": 1.0,
+        "frac_INCOMPRIMIVEL": 0.0,
+        "frac_saturada": 0.0,
+        "incremento_medio": 285.7142857142857,
+        "n_seq": 1,
+        "nome": "PERIODICA L1",
+        "tamanho_medio": 4000,
+        "taxa_desvio": 0.0,
+        "taxa_media": 0.0035
+      },
+      "PERIODICA_L16": {
+        "bits_por_simbolo_max": 0.086,
+        "bits_por_simbolo_media": 0.086,
+        "bits_por_simbolo_min": 0.086,
+        "frac_COMPRIMIVEL": 1.0,
+        "frac_INCOMPRIMIVEL": 0.0,
+        "frac_saturada": 0.0,
+        "incremento_medio": 173.91304347826087,
+        "n_seq": 1,
+        "nome": "PERIODICA L16",
+        "tamanho_medio": 4000,
+        "taxa_desvio": 0.0,
+        "taxa_media": 0.00575
+      },
+      "PERIODICA_L4": {
+        "bits_por_simbolo_max": 0.062,
+        "bits_por_simbolo_media": 0.062,
+        "bits_por_simbolo_min": 0.062,
+        "frac_COMPRIMIVEL": 1.0,
+        "frac_INCOMPRIMIVEL": 0.0,
+        "frac_saturada": 0.0,
+        "incremento_medio": 266.6666666666667,
+        "n_seq": 1,
+        "nome": "PERIODICA L4",
+        "tamanho_medio": 4000,
+        "taxa_desvio": 0.0,
+        "taxa_media": 0.00375
+      }
+    },
+    "c": {
+      "imag": 0.0,
+      "real": -1.0
+    },
+    "curva_exemplar_fronteira": [
+      {
+        "c": 40,
+        "n": 200,
+        "taxa": 0.2
+      },
+      {
+        "c": 42,
+        "n": 400,
+        "taxa": 0.105
+      },
+      {
+        "c": 42,
+        "n": 600,
+        "taxa": 0.07
+      },
+      {
+        "c": 43,
+        "n": 800,
+        "taxa": 0.05375
+      },
+      {
+        "c": 43,
+        "n": 1000,
+        "taxa": 0.043
+      },
+      {
+        "c": 44,
+        "n": 1200,
+        "taxa": 0.03666666666666667
+      },
+      {
+        "c": 44,
+        "n": 1400,
+        "taxa": 0.03142857142857143
+      },
+      {
+        "c": 44,
+        "n": 1600,
+        "taxa": 0.0275
+      },
+      {
+        "c": 44,
+        "n": 1800,
+        "taxa": 0.024444444444444446
+      },
+      {
+        "c": 44,
+        "n": 2000,
+        "taxa": 0.022
+      },
+      {
+        "c": 45,
+        "n": 2200,
+        "taxa": 0.020454545454545454
+      },
+      {
+        "c": 45,
+        "n": 2400,
+        "taxa": 0.01875
+      },
+      {
+        "c": 45,
+        "n": 2600,
+        "taxa": 0.01730769230769231
+      },
+      {
+        "c": 45,
+        "n": 2800,
+        "taxa": 0.01607142857142857
+      },
+      {
+        "c": 45,
+        "n": 3000,
+        "taxa": 0.015
+      },
+      {
+        "c": 46,
+        "n": 3200,
+        "taxa": 0.014375
+      },
+      {
+        "c": 46,
+        "n": 3400,
+        "taxa": 0.013529411764705882
+      },
+      {
+        "c": 46,
+        "n": 3600,
+        "taxa": 0.012777777777777779
+      },
+      {
+        "c": 46,
+        "n": 3800,
+        "taxa": 0.012105263157894737
+      },
+      {
+        "c": 46,
+        "n": 4000,
+        "taxa": 0.0115
+      }
+    ],
+    "janela_W": 1024,
+    "mapa": "z^2 + c",
+    "n_bacia": 40,
+    "n_candidatos_adjacencia": 1708,
+    "n_fronteira": 22,
+    "niveis_setor": 8,
+    "tamanho_orbita": 4000,
+    "tempo_s": 2.58296799659729,
+    "veredito_H1": {
+      "H1_fronteira_incomprimivel": false,
+      "detalhe": {
+        "bits_aleatoria": 3.766,
+        "bits_fronteira": 0.1400909090909091,
+        "bits_periodica16": 0.086,
+        "distancia_relativa_ao_aleatorio": 0.962801139381065,
+        "distancia_relativa_ao_periodico": 0.014362960459614738,
+        "frac_fronteira_INCOMPRIMIVEL": 0.0,
+        "janela_W": 1024,
+        "n_fronteira": 22,
+        "patamar_teorico_W": 0.1
+      }
+    }
+  },
+  "seed": 20261015,
+  "timestamp_utc": "2026-10-15T19:08:39.814513+00:00",
+  "versao": "1.0.0"
+}
